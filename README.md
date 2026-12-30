@@ -14,13 +14,13 @@ Play **Suikoden V** (PS2) as a native Windows program, made on your own PC from 
 
 **[⬇ Latest release](https://github.com/Ozmao/SuikodenV-Native-releases/releases/latest)**
 
-Download `SuikodenV-Native-<version>.zip` (about 5 MB, source code and scripts only).
+Download `SuikodenV-Native-<version>.zip` (about 5 MB: source code, scripts and the setup program, no game files).
 
 - You need Windows 10 or 11 (64-bit), a graphics card with Direct3D 12 or Vulkan, about 8 GB of free space and **your own copy of the game** as a disc image.
 - Unzip it to a short folder path, such as `D:\Games`. You get a folder `SuikodenV-Native-<version>`. Choose its place before the first build: moving the folder afterwards has not been tested.
-- Run `Setup Suikoden V.cmd`. It downloads the build tools (about 1 GB, from their official release pages) into the folder's `tools\portable` and builds the launcher. Nothing is installed on your system. If Windows warns about the file, choose **More info → Run anyway** (or **Run**).
+- Run `Setup Suikoden V.exe`. It downloads the build tools (about 300 MB, about 1 GB once unpacked, from their official release pages) into the folder's `tools\portable` and builds the launcher. Nothing is installed on your system. The setup program is not signed, so Windows may warn about it: choose **More info → Run anyway** (or **Run**).
 - Start `Suikoden V Launcher.exe`, put your disc image in `Discs\US`, `Discs\EU` or `Discs\Asia`, and press **Build for this disc** on the Disc page. The first build takes a long time.
-- **It updates itself.** On the About page, **Look for an update** asks for a newer release; nothing is downloaded until you press **Update to ...**. Your memory cards, settings and disc images stay as they are.
+- **It updates itself.** The launcher asks GitHub for a newer release when it starts, and the button on the About page lights up as **Update to ...** when one is out. Nothing is downloaded until you press it. Your memory cards, settings and disc images stay as they are.
 
 Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 
@@ -30,6 +30,7 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 - **Up to 4× the PS2 resolution** (8× with the PCSX2 renderer), 60 fps, several picture looks, window or full screen.
 - **Memory card saves**, plus quick save and quick load (F5 / F8) at any moment.
 - **Your own controls:** keyboard, mouse and gamepad, a controller test, and your own button layout.
+- **Your own picture** as the launcher's background.
 - **A quick menu in the game** (F1, or the Guide button or Select + Start on a controller): resolution, picture look, widescreen, keys, volume, reverb and more without leaving the game.
 - **A problem report** on F9: a picture, the log and the machine's state, to help find bugs.
 - **Experimental: AI upscaling** of the game's textures with Real-ESRGAN, downloaded only when you ask for it.

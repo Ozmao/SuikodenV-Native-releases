@@ -14,7 +14,7 @@ This page takes you from the download to playing, and explains every page of the
 
 1. Download `SuikodenV-Native-<version>.zip` from the [latest release](https://github.com/Ozmao/SuikodenV-Native-releases/releases/latest).
 2. Unzip it to a short folder path, such as `D:\Games`. You get a folder `SuikodenV-Native-<version>`. Choose its place now: moving the folder after the first build has not been tested.
-3. Open that folder and run `Setup Suikoden V.cmd`. It downloads the build tools (about 1 GB, from their official release pages) into `tools\portable` and then builds `Suikoden V Launcher.exe`. Nothing is installed on your system. If Windows warns about the file, choose **More info → Run anyway** (or **Run**).
+3. Open that folder and run `Setup Suikoden V.exe`. It downloads the build tools (about 300 MB, about 1 GB once unpacked, from their official release pages) into `tools\portable`, builds `Suikoden V Launcher.exe` and offers to start it. Nothing is installed on your system. The setup program is not signed, so Windows may warn about it: choose **More info → Run anyway** (or **Run**). If something fails, it says what went wrong and offers **Try again** and **Copy details** (see section 11).
 
 ## 3. Add your disc
 
@@ -72,6 +72,7 @@ Your disc's region, its folder, the build buttons and the widescreen patch (see 
 - **Text and menus:** Soft, Sharp or Sharpest.
 - **Renderer:** Classic is this port's own and the tested one. PCSX2's renderer allows up to 8×, but AI upscaling needs Classic.
 - **Widescreen menus:** keeps menus and text boxes at their 4:3 shape in 16:9. Off, they are stretched to the full width. The war-battle board and film fixes are always on.
+- **Launcher background:** **Choose picture…** puts your own picture (PNG, JPG, BMP or GIF) behind the launcher. The launcher keeps its own copy, so the original can be moved or deleted. **Restore default** brings the standard picture back.
 
 ### Controls
 
@@ -92,7 +93,7 @@ See section 8.
 
 ### About
 
-The version, **Look for an update** (see section 9), the keys, and buttons that open the game folder, the quick saves, the logs and the disc folders.
+The version, the update button (see section 9), the keys, and buttons that open the game folder, the quick saves, the logs and the disc folders.
 
 ## 8. AI upscaling (experimental)
 
@@ -106,9 +107,11 @@ This makes the game's own textures sharper with an AI upscaler (Real-ESRGAN) tha
 
 ## 9. Updates
 
-On the About page, **Look for an update** asks GitHub for a newer release. Nothing is downloaded until you press **Update to ...**. The launcher then puts the new code in place, builds your games again (this can take a while) and starts the new launcher.
+The launcher asks GitHub for a newer release once when it starts. The update button on the About page stays dimmed until there is one, then reads **Update to ...**. Nothing is downloaded until you press it. The launcher then puts the new code in place, builds itself again and restarts, and every game you built is built again, one after another. That takes a while, and a game cannot be played until its build is done. If GitHub cannot be reached, the button stays dimmed until the next start.
 
-Your memory cards, quick saves, settings, disc images and builds stay as they are. Replaced files are kept in `update\backup-<version>`.
+Version 0.2.0 does not look by itself: there, press **Look for an update** on the About page first.
+
+Your memory cards, quick saves, settings and disc images stay as they are. Replaced files are kept in `update\backup-<version>`.
 
 The button does not update a folder made with `git clone`: update that with git, or see section 13.
 
@@ -124,9 +127,11 @@ The button does not update a folder made with `git clone`: update that with git,
 | Build log | `build.log` next to the memory card |
 | Settings for every region | `games\suikoden5\keys.ini` and `switches.txt` (they can be edited by hand too) |
 | AI upscaling | `games\suikoden5\textures` |
+| Your launcher background | `games\suikoden5\launcher-background.*` |
 
 ## 11. If something goes wrong
 
+- **The setup program stops with an error:** it says what went wrong. Press **Try again**. If it fails again, press **Copy details** and paste what it copied into a report (section 12).
 - **The build stops with an error:** press **Build log** on the Disc page and look at the end. Then try **Build again**: what was done is kept.
 - **Menus look wrong in 16:9 (Asian disc):** turn off **Widescreen menus** on the Picture page, or play in 4:3.
 - **The picture is slow:** lower the inner resolution on the Picture page.
@@ -136,6 +141,7 @@ The button does not update a folder made with `git clone`: update that with git,
 
 Report on the [issues page](https://github.com/Ozmao/SuikodenV-Native-releases/issues). Say which disc you have (North America, Europe or Asia) and where in the game it happened.
 
+- **Setup problems:** press **Copy details** on the setup program's error screen and paste what it copied.
 - **Build problems:** attach the build log.
 - **In the game:** press **F9** right when it happens. That makes a folder in `reports` next to your memory card. Attach its `info.txt`, `log.txt` and `picture.png`. Do **not** attach `report.state` or `report.state.ps2`: they are a copy of the game's memory and of your memory card.
 - **Sound drops or crashes:** attach the newest file from `logs`.
