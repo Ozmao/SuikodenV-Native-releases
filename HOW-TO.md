@@ -25,14 +25,16 @@ This page takes you from the download to playing, and explains every page of the
 ## 4. Build the game
 
 1. On the Disc page press **Build for this disc**.
-2. The launcher asks before it starts. It builds the 4:3 version first, then the 16:9 version if a widescreen patch for your disc is there. If none is there yet, it offers to look for one:
+2. The launcher asks before it starts. It builds the 4:3 version first, then the 16:9 version. For the North American and the European disc it has its own widescreen patch. For another disc, if no patch is there yet, it offers to look for one:
    - **Yes:** it downloads the patch for your disc from PCSX2's patch list on GitHub (a small text file), then builds 4:3 and 16:9.
    - **No:** it builds only the 4:3 version.
    - **Cancel:** nothing happens.
 3. The first build takes a long time: it translates and compiles the whole game. It runs at low priority, so the PC stays usable, and you may close the launcher meanwhile.
 4. **Stop the build** stops it; what it has done so far is kept for the next build. **Build log** shows what it is doing.
 
-The patch can also be fetched later with **Look for a widescreen patch**; press **Build again** afterwards to make the 16:9 version.
+For another disc the patch can also be fetched later with **Look for a widescreen patch**; press **Build again** afterwards to make the 16:9 version.
+
+Only one region builds at a time.
 
 ## 5. Play
 
@@ -53,7 +55,7 @@ Your saves go on the game's own memory card, like on a PS2. Quick saves (F5) are
 
 On a controller, the **Guide** button or **Select + Start** opens the quick menu. In the menu ✕ (A) chooses, ○ (B) goes back; on the keyboard use the arrows, Enter and Esc.
 
-The quick menu has: Resume, Quick save, Quick load, Picture look, Resolution, Text and menus, Overscan crop, Widescreen, Full screen, Show keys, Change keys, **Sound and mouse** (volume, reverb, sound stretch, notice tone, mouse) and Quit the game.
+The quick menu has: Resume, Quick save, Quick load, Picture look, Resolution, Text and menus, Overscan crop, Widescreen, Full screen, Show keys, Change keys, **Cheats**, **Sound and mouse** (volume, reverb, sound stretch, notice tone, mouse) and Quit the game.
 
 ## 7. The launcher, page by page
 
@@ -61,7 +63,7 @@ The line above **▶ PLAY** sums up your choices: region, screen shape, window o
 
 ### Disc
 
-Your disc's region, its folder, the build buttons and the widescreen patch (see sections 3 and 4). Each region is built once and has its own memory card.
+Your disc's region, its folder, the build buttons and the widescreen patch (see sections 3 and 4). Each region is built once and has its own memory card. If a build has no 16:9 version, the page says why. If the 16:9 version was built with an older patch, it says so: press **Build again** to use the new one.
 
 ### Picture
 
@@ -86,6 +88,21 @@ Your disc's region, its folder, the build buttons and the widescreen patch (see 
 - **Sound:** echo in halls and caves (the console's reverb), and keep the sound smooth when the game runs slow for a moment.
 - **Notices:** a short tone with notices on screen, such as quick save and quick load.
 - **Button recording:** each session saves your button presses and a copy of the memory card (about 8 MB) in the quick-saves folder, so a problem can be played back. Turn it off to save space; old recordings can be deleted by hand.
+- **Loading:** load the game's data into memory at launch, for fewer load hitches. On by default.
+
+### Cheats
+
+Experience, potch and SP multipliers, items that never run out, big stacks, Viki early, the Blinking Mirror once your castle is taken, and your own codes (**Add code**). They work on the North American disc. The F1 quick menu has them too.
+
+### Randomizer
+
+- **Seed:** a number; **New seed** picks one. The same seed with the same switches gives the same game, so two players can race the same shuffle.
+- **Enemies:** strength (Off, Mild, Wild) and what they drop.
+- **Your people:** stats, magic talent, skills, weapons and rune slots, swapped between people so the army as a whole stays as strong.
+- **Shops and spells:** prices and spell power (Off, Mild, Wild).
+- **Chests:** Off, **Same kind** (a helmet stays a helmet) or **Anything**. Story items stay as they are.
+
+Start a new game with the randomizer on. It works on the North American disc.
 
 ### Upscaling
 
@@ -128,6 +145,7 @@ The button does not update a folder made with `git clone`: update that with git,
 | Settings for every region | `games\suikoden5\keys.ini` and `switches.txt` (they can be edited by hand too) |
 | AI upscaling | `games\suikoden5\textures` |
 | Your launcher background | `games\suikoden5\launcher-background.*` |
+| Cheats and randomizer | `cheats.txt` and `randomizer.txt` next to the memory card |
 
 ## 11. If something goes wrong
 

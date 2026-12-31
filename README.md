@@ -33,6 +33,7 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 - **Your own picture** as the launcher's background.
 - **A quick menu in the game** (F1, or the Guide button or Select + Start on a controller): resolution, picture look, widescreen, keys, volume, reverb and more without leaving the game.
 - **Cheats** on the launcher's Cheats page or in the F1 menu: experience, potch and SP multipliers, items that never run out, big stacks, Viki early, the Blinking Mirror once your castle is taken, and your own codes. The built-in cheats are for the US disc.
+- **A randomizer** on the launcher's Randomizer page: pick a seed and shuffle what chests hold, enemy drops, enemy strength, prices, spell power, and your people's stats, magic talent, skills, weapons and rune slots. The same seed gives the same game, so two players can race the same shuffle. For the US disc.
 - **Loading ahead:** at launch the game loads its data into memory in the background, so there are fewer load hitches while you play. On by default; switch it off on the launcher's Game page.
 - **A problem report** on F9: a picture, the log and the machine's state, to help find bugs.
 - **Experimental: AI upscaling** of the game's textures with Real-ESRGAN, downloaded only when you ask for it.
@@ -42,10 +43,10 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 | Disc | Serial | State |
 |---|---|---|
 | North America | SLUS-21291 | Played from start to the true ending. Widescreen, menu fix and war-board fix work. |
-| Europe (PAL) | SLES-54087 | Builds in 16:9 and 4:3. Checked with PCSX2's own 16:9 file from the start up to Sol-Falena (films, menus, field). Not played through; the war board in 16:9 is untested. |
+| Europe (PAL) | SLES-54087 | Builds in 16:9 and 4:3. 16:9 was checked from the start up to Sol-Falena (films, menus, field) with PCSX2's patch; the launcher's own patch, new in 0.5.0, gave the same picture on the start screen, but has not been played further. Not played through; the war board in 16:9 is untested. |
 | Asia / Japan | | Not tested yet. |
 
-16:9 uses the widescreen patch for your disc from PCSX2's patch list, which the launcher downloads only when you ask.
+16:9 uses the launcher's own widescreen patches for the North American and the European disc, which come with the download. For another disc the launcher can look for a patch on PCSX2's patch list, only when you ask.
 
 ## Known issues
 
@@ -68,7 +69,7 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 - **Konami and the original developers of Suikoden V**, for a great game to build on.
 - [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) by **exoteric33** and contributors, which started as [ps2-web-recomp](https://github.com/snuri00/ps2-web-recomp) by **Samir Nuri** (MIT).
 - [PCSX2](https://github.com/PCSX2/pcsx2) by the **PCSX2 Dev Team** (GPL-3.0), for the graphics code of the PCSX2 renderer.
-- The widescreen patches on [PCSX2's patch list](https://github.com/PCSX2/pcsx2_patches): **nemesis2000** (North American disc), **El_Patas** and **sergx12** (European disc).
+- The widescreen patches on [PCSX2's patch list](https://github.com/PCSX2/pcsx2_patches): **nemesis2000** (North American disc), **El_Patas** and **sergx12** (European disc), used up to version 0.4.0. Since 0.5.0 the launcher has its own patches, written for this project.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) by **Xintao Wang** (models, BSD 3-clause) and [Real-ESRGAN ncnn Vulkan](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan) (MIT), which includes realsr-ncnn-vulkan by **nihui** (MIT).
 - Smaller parts: puff by **Mark Adler** (zlib), MPEG tables from Play! by **Jean-Philip Desjardins** (BSD 2-clause), the CHD format after MAME by **Aaron Giles** and MAMEdev (BSD 3-clause), and the memory card format after mymc by **Ross Ridge** (public domain). The full list is in [NOTICE.txt](NOTICE.txt).
 
