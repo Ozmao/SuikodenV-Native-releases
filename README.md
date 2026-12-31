@@ -32,6 +32,8 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 - **Your own controls:** keyboard, mouse and gamepad, a controller test, and your own button layout.
 - **Your own picture** as the launcher's background.
 - **A quick menu in the game** (F1, or the Guide button or Select + Start on a controller): resolution, picture look, widescreen, keys, volume, reverb and more without leaving the game.
+- **Cheats** on the launcher's Cheats page or in the F1 menu: experience, potch and SP multipliers, items that never run out, big stacks, Viki early, the Blinking Mirror once your castle is taken, and your own codes. The built-in cheats are for the US disc.
+- **Loading ahead:** at launch the game loads its data into memory in the background, so there are fewer load hitches while you play. On by default; switch it off on the launcher's Game page.
 - **A problem report** on F9: a picture, the log and the machine's state, to help find bugs.
 - **Experimental: AI upscaling** of the game's textures with Real-ESRGAN, downloaded only when you ask for it.
 
