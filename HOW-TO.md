@@ -114,11 +114,12 @@ The version, the update button (see section 9), the keys, and buttons that open 
 
 ## 8. AI upscaling (experimental)
 
-This makes the game's own textures sharper with an AI upscaler (Real-ESRGAN) that runs on your graphics card. It works only on textures your own game shows you, and nothing leaves your PC. It needs the **Classic** renderer.
+This makes the game's own textures sharper with an AI upscaler (Real-ESRGAN) that runs on your graphics card. It works only on the textures of your own disc, and nothing leaves your PC. It needs the **Classic** renderer.
 
-1. **Save the textures:** turn on **Save the game's textures while you play**, then play. Each texture is saved once, the first time the game shows it. Saving can cost a short moment when new textures appear, so turn it off when you are not collecting.
+1. **Get the textures:** press **Get the textures from the disc**. It reads them off your disc image in about a minute, and the disc is only read: the image your game was built from, or, before the first build, an `.iso` in the disc folder of the region chosen on the Disc page. Close the game first, and wait until a build is done. **Stop** keeps what is saved so far: press the button again for the rest.
+   A few textures are only put together while the game runs, such as talking faces and some effects. To catch those too, turn on **Also save textures while you play**. Each is saved once, the first time the game shows it. Saving can cost a short moment when a new texture appears, so turn it off when you are not collecting.
 2. **Upscale them:** press **Download the upscaler** once (about 43 MB, from its official release page; the launcher checks that it is exactly the expected file), or **Choose upscaler…** if you already have it. Pick a style (Sharp keeps the most detail, Smooth suits drawn art, Fast takes the least time) and a size (4× or 2×), then press **Upscale new textures**. **Stop** stops it.
-3. **Play with them:** turn on **Use the upscaled textures**. It takes effect the next time the game starts.
+3. **Play with them:** turn on **Use the upscaled textures**. It takes effect the next time the game starts. The upscaled textures load in the background, so the game does not stop to wait for them: one that is not ready yet shows the original for a moment.
 
 **Start over** deletes the upscaled textures so they can be made again with another style or size; the saved textures and the upscaler stay.
 

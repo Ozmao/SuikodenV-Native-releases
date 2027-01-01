@@ -36,7 +36,7 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 - **A randomizer** on the launcher's Randomizer page: pick a seed and shuffle what chests hold, enemy drops, enemy strength, prices, spell power, and your people's stats, magic talent, skills, weapons and rune slots. The same seed gives the same game, so two players can race the same shuffle. For the US disc.
 - **Loading ahead:** at launch the game loads its data into memory in the background, so there are fewer load hitches while you play. On by default; switch it off on the launcher's Game page.
 - **A problem report** on F9: a picture, the log and the machine's state, to help find bugs.
-- **Experimental: AI upscaling** of the game's textures with Real-ESRGAN, downloaded only when you ask for it.
+- **Experimental: AI upscaling** of the game's textures with Real-ESRGAN, downloaded only when you ask for it. The textures come straight from your disc, and the upscaled ones load in the background while you play.
 
 ## Regions
 
@@ -58,9 +58,9 @@ Step by step, with every page of the launcher: **[HOW-TO.md](HOW-TO.md)**.
 
 <p align="center"><img src="images/launcher-controls.png" width="760" alt="The launcher's Controls page: the controller test with a controller holding a few buttons, and the list of controller buttons to change"></p>
 
-**AI upscaling.** Save the textures while you play, upscale them, then play with them. The upscaler is a separate download of about 43 MB, fetched only when you press the button.
+**AI upscaling.** Get the textures from your disc in about a minute, upscale them, then play with them. You no longer have to play through the game first to collect them. The upscaler is a separate download of about 43 MB, fetched only when you press the button.
 
-<p align="center"><img src="images/launcher-upscaling.png" width="760" alt="The launcher's Upscaling page: saving the textures, the upscaler's style and size, and playing with the upscaled textures"></p>
+<p align="center"><img src="images/launcher-upscaling.png" width="760" alt="The launcher's Upscaling page: getting the textures from your disc, saving them while you play, and the upscaler's style and size"></p>
 
 <sub>The screenshots show the launcher before a disc was added. Its pictures are its own art, not from the game.</sub>
 
